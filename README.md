@@ -1,28 +1,52 @@
-# VALHALLA · Training Club Madrid
+# ⚔️ VALHALLA · Training Club Madrid
 
-🔗 **Demo en vivo:** https://sergioperez3.github.io/VALHALLA/
+Web ficticia de un centro deportivo en una nave industrial de Madrid con temática vikinga: boxeo, sala de fuerza, CrossFit y Pilates & Yoga. Proyecto de portfolio pensado como web real para un cliente, con reservas, tarifas y todo preparado para conectar un backend.
 
-Web demo de un centro deportivo con temática vikinga (negocio ficticio): boxeo, sala de fuerza, CrossFit y Pilates & Yoga.
+**🔗 [Ver la web en vivo](https://sergioperez3.github.io/VALHALLA/)**
 
-**Hecha con:** HTML, CSS y JavaScript sin librerías, en un solo archivo.
+![VALHALLA](media/puertas.jpg)
 
-## Qué incluye
-- **Portada:** puertas vikingas en 3 capas que se abren en 3D con el scroll y entran a la nave. Brasas en canvas y título en runas que se convierten en letras.
-- **Disciplinas:** scroll horizontal con las 4 disciplinas.
-- **La Arena (boxeo):** saco con física, combos y sonido generado con WebAudio; generador de combos; temporizador de rounds con campana.
-- **La Forja (fuerza):** calculadora de 1RM (Epley + Brzycki), barra con discos animados y nivel según el peso corporal.
-- **Ragnarök (CrossFit):** WOD del día en carta rúnica que se gira, con temporizador AMRAP / EMOM / For time.
-- **Yggdrasil (Pilates & Yoga):** respiración guiada.
-- **Horario semanal:** filtros por disciplina y entrenador, reservas con plazas limitadas, "Mis reservas", cancelación, archivo .ics y confirmación por WhatsApp.
-- **Instalaciones:** fotos con puntos interactivos.
-- **Equipo:** tarjetas de entrenadores que se giran.
-- **Tarifas:** 3 planes, descuento trimestral o anual, extras y botón preparado para Stripe.
-- **Contacto:** indicador de abierto o cerrado en tiempo real (hora de Madrid), mapa y formulario de clase gratis.
-- **Legal (RGPD):** aviso legal, privacidad, banner de cookies y botón flotante de WhatsApp.
+## ✨ Funcionalidades
 
-## Próximamente: backend
-Ahora funciona en **modo demo**: las reservas se guardan en el navegador (`localStorage`).
-El front ya está preparado para conectarse a una API en **Node + Express + MongoDB**, con panel de administración para el dueño y pagos con **Stripe**. Solo hará falta cambiar `API_URL` en el script.
+- **Portada cinematográfica con el scroll**:
+  - Las puertas vikingas se abren en 3D (3 capas recortadas de la misma imagen) y la cámara atraviesa el umbral hasta la nave.
+  - Brasas animadas en `canvas`, destello de luz, temblor de pantalla y título en runas que se transforman en letras.
+- **Disciplinas en scroll horizontal**: La Arena (Boxeo), La Forja (Sala de gym), Ragnarök (CrossFit) e Yggdrasil (Pilates & Yoga).
+- **🥊 La Arena**:
+  - Saco de boxeo con física: se balancea según dónde golpeas y tiene contador de combos y potencia.
+  - Sonido de golpe generado con Web Audio API, sin archivos.
+  - Generador de combos por niveles y temporizador de rounds con campana.
+- **🏋️ La Forja**: calculadora de 1RM (fórmulas de Epley y Brzycki) con barra y discos que se cargan animados, tabla de porcentajes y nivel según el peso corporal.
+- **⚡ Ragnarök**: carta rúnica que se gira para revelar el WOD del día, con temporizador AMRAP / EMOM / For time y contador de rondas.
+- **🌳 Yggdrasil**: sección clara y tranquila con ejercicio de respiración guiada.
+- **📅 Horario semanal interactivo**:
+  - Filtros por disciplina y entrenador, y semana actual o siguiente.
+  - Reservas con plazas limitadas, "Mis reservas" y cancelación.
+  - Exportación a calendario (`.ics`) y confirmación por WhatsApp.
+- **Instalaciones** con puntos interactivos sobre las fotos.
+- **Equipo**: tarjetas de entrenadores que se giran.
+- **Tarifas**: 3 planes, descuento trimestral o anual, extras con total animado y botón preparado para Stripe.
+- **Contacto**:
+  - Indicador "Abierto/Cerrado ahora" con la hora de Madrid, mapa y formulario de clase de prueba gratis.
+  - Textos legales (RGPD), banner de cookies y botón flotante de WhatsApp.
+- Diseño responsive con versión específica para móvil.
+
+## 🛠️ Tecnologías
+
+HTML5, CSS3 (3D transforms, sticky, custom properties, backdrop-filter) y JavaScript vanilla, sin frameworks:
+- `canvas` para las brasas y Web Audio API para los sonidos.
+- `IntersectionObserver` y Web Animations API.
+- `Intl` para la hora de Madrid.
+- Generación de archivos `.ics` con `Blob`.
+
+## 🔌 Próximamente: backend
+
+Ahora funciona en **modo demo**: las reservas se guardan en el navegador (`localStorage`). Todas las llamadas pasan por un objeto `api`, preparado para conectarse a una API en **Node + Express + MongoDB**, con panel de administración para el dueño y pagos con **Stripe**. Solo hará falta rellenar `API_URL`.
+
+## 🎨 Imágenes
+
+Generadas con IA (Google Gemini) a partir de prompts diseñados para que todo el centro tenga el mismo estilo: una nave industrial real con murales vikingos.
 
 ---
-Diseño y desarrollo: **Sergio Pérez** · Imágenes generadas con IA
+
+Centro deportivo ficticio · Teléfono, precios y reservas simulados · Diseño y desarrollo: **Sergio Pérez**
