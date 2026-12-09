@@ -1,6 +1,6 @@
 # ⚔️ VALHALLA · Training Club Madrid
 
-Web ficticia de un centro deportivo en una nave industrial de Madrid con temática vikinga: boxeo, sala de fuerza, CrossFit y Pilates & Yoga. Proyecto de portfolio pensado como web real para un cliente, con reservas, tarifas y todo preparado para conectar un backend.
+Web ficticia de un centro deportivo en una nave industrial de Madrid con temática vikinga: boxeo, sala de fuerza, CrossFit y Pilates & Yoga. Proyecto pensado como web real para un cliente, con reservas, tarifas y todo preparado para conectar un backend.
 
 **🔗 [Ver la web en vivo](https://sergioperez3.github.io/VALHALLA/)**
 
