@@ -1,5 +1,7 @@
 # VALHALLA · Training Club Madrid
 
+🔗 **Demo en vivo:** https://sergioperez3.github.io/VALHALLA/
+
 Web demo de un centro deportivo con temática vikinga (negocio ficticio): boxeo, sala de fuerza, CrossFit y Pilates & Yoga.
 
 **Hecha con:** HTML, CSS y JavaScript sin librerías, en un solo archivo.
@@ -18,20 +20,9 @@ Web demo de un centro deportivo con temática vikinga (negocio ficticio): boxeo,
 - **Contacto:** indicador de abierto o cerrado en tiempo real (hora de Madrid), mapa y formulario de clase gratis.
 - **Legal (RGPD):** aviso legal, privacidad, banner de cookies y botón flotante de WhatsApp.
 
-## Backend
-Ahora mismo funciona en **modo demo**: las reservas se guardan en el navegador con `localStorage`.
-Todo pasa por el objeto `api` del script. Para conectar el backend (Node + Express + MongoDB + Stripe), basta con rellenar:
-
-```js
-const API_URL = 'https://tu-api.onrender.com';
-```
-
-Endpoints previstos:
-- `GET /api/clases`
-- `POST /api/reservas`
-- `DELETE /api/reservas/:id`
-- `POST /api/contacto`
-- `POST /api/checkout`
+## Próximamente: backend
+Ahora funciona en **modo demo**: las reservas se guardan en el navegador (`localStorage`).
+El front ya está preparado para conectarse a una API en **Node + Express + MongoDB**, con panel de administración para el dueño y pagos con **Stripe**. Solo hará falta cambiar `API_URL` en el script.
 
 ---
 Diseño y desarrollo: **Sergio Pérez** · Imágenes generadas con IA
